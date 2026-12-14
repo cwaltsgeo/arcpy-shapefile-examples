@@ -1,0 +1,61 @@
+<PAMDataset>
+  <Subdataset name="0">
+    <PAMDataset>
+      <Metadata>
+        <MDI key="GRIB_LONG_NAME">2[m] HTGL="Specified height level above ground"</MDI>
+        <MDI key="GRIB_UNIT">[K]</MDI>
+        <MDI key="GRIB_COMMENT">Temperature [K]</MDI>
+        <MDI key="GRIB_ELEMENT">TMP</MDI>
+        <MDI key="GRIB_SHORT_NAME">2:HTGL:m</MDI>
+        <MDI key="GRIB_REF_TIME">1795910400 sec UTC</MDI>
+        <MDI key="GRIB_VALID_TIME">1795910400 sec UTC</MDI>
+        <MDI key="GRIB_FORECAST_SECONDS">0 sec</MDI>
+      </Metadata>
+      <PAMRasterBand band="1">
+        <Description>2:HTGL:m [Nov 29 00:00:00 2026
+]</Description>
+        <Histograms>
+          <HistItem>
+            <HistMin>255.9527740478516</HistMin>
+            <HistMax>302.5427551269531</HistMax>
+            <BucketCount>256</BucketCount>
+            <IncludeOutOfRange>1</IncludeOutOfRange>
+            <Approximate>0</Approximate>
+            <HistCounts>1|0|0|0|0|2|0|0|0|1|1|2|1|0|2|3|3|3|3|0|3|8|0|6|6|4|8|3|6|6|5|7|7|15|4|8|12|14|7|8|14|14|4|9|9|10|10|14|9|13|18|18|18|11|17|16|18|14|17|17|13|20|19|22|15|16|23|17|34|23|14|21|32|26|21|33|36|29|25|28|29|61|64|68|71|91|82|92|114|125|111|150|176|196|213|185|152|140|155|168|158|169|181|164|134|142|175|155|173|167|158|153|169|165|170|161|164|136|179|181|145|149|188|188|191|231|208|200|167|187|180|194|175|188|161|152|154|143|138|120|142|140|166|150|174|195|211|185|182|172|175|152|142|147|142|173|142|152|127|119|97|101|86|74|72|74|77|71|78|76|75|103|96|104|106|105|106|91|127|121|121|126|141|137|132|134|167|156|157|180|171|212|210|198|195|227|210|214|221|206|237|217|217|256|240|212|200|220|173|159|160|151|153|164|138|152|151|152|150|134|185|197|160|182|208|232|208|162|154|104|78|74|60|60|56|46|56|51|76|40|37|41|60|69|32|6|7|1|3|2|3|0|1|1|1|1</HistCounts>
+          </HistItem>
+        </Histograms>
+        <Metadata>
+          <MDI key="GRIB_DISCIPLINE">0(Meteorological)</MDI>
+          <MDI key="GRIB_IDS">CENTER=7(US National Weather Service - NCEP (WMC)) SUBCENTER=0 MASTER_TABLE=2 LOCAL_TABLE=1 SIGNF_REF_TIME=1(Start_of_Forecast) REF_TIME=2026-11-29T00:00:00Z PROD_STATUS=0(Operational) TYPE=1(Forecast)</MDI>
+          <MDI key="GRIB_PDS_PDTN">0</MDI>
+          <MDI key="GRIB_PDS_TEMPLATE_NUMBERS">0 0 2 0 81 0 0 0 1 0 0 0 0 103 0 0 0 0 2 255 0 0 0 0 0</MDI>
+          <MDI key="GRIB_PDS_TEMPLATE_ASSEMBLED_VALUES">0 0 2 0 81 0 0 1 0 103 0 2 255 0 0</MDI>
+          <MDI key="GRIB_UNIT">[C]</MDI>
+          <MDI key="GRIB_COMMENT">Temperature [C]</MDI>
+          <MDI key="GRIB_ELEMENT">TMP</MDI>
+          <MDI key="GRIB_SHORT_NAME">2:HTGL:m</MDI>
+          <MDI key="GRIB_REF_TIME">1795910400</MDI>
+          <MDI key="GRIB_VALID_TIME">1795910400</MDI>
+          <MDI key="GRIB_FORECAST_SECONDS">0</MDI>
+          <MDI key="STATISTICS_MINIMUM">255.95277404785</MDI>
+          <MDI key="STATISTICS_MAXIMUM">302.54275512695</MDI>
+          <MDI key="STATISTICS_MEAN">284.6783674685</MDI>
+          <MDI key="STATISTICS_STDDEV">8.8258419504705</MDI>
+          <MDI key="STATISTICS_MEDIAN">284.089469</MDI>
+          <MDI key="STATISTICS_COUNT">24885.000000</MDI>
+          <MDI key="STATISTICS_SKIPFACTORX">1</MDI>
+          <MDI key="STATISTICS_SKIPFACTORY">1</MDI>
+          <MDI key="STATISTICS_EXCLUDEDVALUES"></MDI>
+          <MDI key="STATISTICS_COVARIANCES">77.89548613468469</MDI>
+        </Metadata>
+        <Metadata domain="GRIB">
+          <MDI key="DRS_DRTN">0</MDI>
+          <MDI key="DRS_REF_VALUE">25595.2773437500</MDI>
+          <MDI key="DRS_BINARY_SCALE_FACTOR">0</MDI>
+          <MDI key="DRS_DECIMAL_SCALE_FACTOR">2</MDI>
+          <MDI key="DRS_NBITS">13</MDI>
+        </Metadata>
+      </PAMRasterBand>
+    </PAMDataset>
+  </Subdataset>
+</PAMDataset>
